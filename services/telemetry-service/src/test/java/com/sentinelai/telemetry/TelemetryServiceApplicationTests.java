@@ -4,6 +4,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.web.server.LocalServerPort;
 import org.springframework.test.context.ActiveProfiles;
+import tools.jackson.databind.ObjectMapper;
 
 import java.net.URI;
 import java.net.http.HttpClient;
@@ -20,6 +21,7 @@ class TelemetryServiceApplicationTests {
 	private int port;
 
 	private final HttpClient client = HttpClient.newHttpClient();
+	private final ObjectMapper objectMapper = new ObjectMapper();
 
 	@Test
 	void contextLoads() {
@@ -33,7 +35,9 @@ class TelemetryServiceApplicationTests {
 		);
 
 		assertEquals(200, response.statusCode());
-		assertTrue(response.body().contains("\"status\":\"UP\""));
+		var json = objectMapper.readTree(response.body());
+		assertEquals("UP", json.path("status").asString());
+		//assertTrue(response.body().contains("\"status\":\"UP\""));
 	}
 
 	@Test
