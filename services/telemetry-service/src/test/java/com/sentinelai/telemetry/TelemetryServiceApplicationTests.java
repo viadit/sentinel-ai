@@ -37,7 +37,6 @@ class TelemetryServiceApplicationTests {
 		assertEquals(200, response.statusCode());
 		var json = objectMapper.readTree(response.body());
 		assertEquals("UP", json.path("status").asString());
-		//assertTrue(response.body().contains("\"status\":\"UP\""));
 	}
 
 	@Test

@@ -16,10 +16,10 @@ target/
 ### IntelliJ IDEA ###
 .idea
 *.iws
-*.iml
+
 *.ipr
-.idea/
-.DS_Store
+
+
 .env
 *.log
 
