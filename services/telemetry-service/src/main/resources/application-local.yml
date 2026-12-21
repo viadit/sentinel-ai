@@ -1,0 +1,11 @@
+server:
+  address: 127.0.0.1
+
+management:
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    com.sentinelai.telemetry: DEBUG
