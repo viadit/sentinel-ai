@@ -1,0 +1,13 @@
+{
+  "eventId": "evt-001",
+  "timestamp": "2026-12-20T10:00:00Z",
+  "service": "inventory-service",
+  "environment": "production-simulation",
+  "level": "INFO",
+  "traceId": "trace-001",
+  "correlationId": "corr-001",
+  "eventType": "REQUEST_COMPLETED",
+  "responseTimeMs": 120,
+  "statusCode": 200,
+  "message": "Inventory fetched successfully"
+}

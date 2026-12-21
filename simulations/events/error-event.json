@@ -1,0 +1,13 @@
+{
+  "eventId": "evt-002",
+  "timestamp": "2026-12-20T10:01:00Z",
+  "service": "inventory-service",
+  "environment": "production-simulation",
+  "level": "ERROR",
+  "traceId": "trace-002",
+  "correlationId": "corr-002",
+  "eventType": "DB_CONNECTION_TIMEOUT",
+  "responseTimeMs": 3500,
+  "statusCode": 503,
+  "message": "Database connection pool exhausted"
+}
